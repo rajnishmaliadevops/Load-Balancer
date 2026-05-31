@@ -1,0 +1,12 @@
+variable "vm_name" {}
+variable "vm_size" {}
+variable "rg_name" {}
+variable "location_name" {}
+variable "admin_username" {}
+variable "admin_password" {}
+variable "image_publisher" {}
+variable "image_offer" {}   
+variable "image_sku" {}
+variable "nic_name" {}
+variable "vnet_name" {}
+variable "subnet_name" {}
